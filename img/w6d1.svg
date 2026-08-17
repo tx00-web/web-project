@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="535" viewBox="0 0 1120 535" role="img" aria-labelledby="title desc">
+<title id="title">React authentication lifecycle</title><desc id="desc">Authentication state controls navigation, protected pages and authenticated API requests.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#61758B"/></marker></defs>
+<rect width="1120" height="535" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" text-anchor="start" font-size="30" fill="#16263A" font-weight="700">React authentication lifecycle</text>
+<text x="35" y="67" text-anchor="start" font-size="17" fill="#53657A" font-weight="400">Authentication state controls navigation, protected pages and authenticated API requests.</text>
+<path d="M34 88 H1086" stroke="#E1E7EE" stroke-width="1"/>
+<path d="M220 170 L295 170" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M515 170 L600 170" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M825 170 L885 170" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="833.62" y="142" width="42.77" height="21" rx="4" fill="white"/>
+<text x="855" y="158" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">JWT</text>
+<path d="M982 213 L982 260 L188 260 L188 302" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M982 260 L540 260 L540 302" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M982 260 L905 260 L905 302" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M905 378 L905 414" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M188 378 L188 414" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M70 448 L19 448 L19 170 L35 170" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="35" y="127" width="185" height="86" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="127.5" y="160.5" text-anchor="middle" font-size="21" fill="#1D4F91" font-weight="700">Login / signup</text>
+<text x="127.5" y="190.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">React form</text>
+<rect x="295" y="127" width="220" height="86" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="405.0" y="160.5" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Auth API</text>
+<text x="405.0" y="190.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Express signup / login</text>
+<rect x="600" y="127" width="225" height="86" rx="12" fill="#FFF0E1" stroke="#CB893E" stroke-width="1.7"/>
+<text x="712.5" y="160.5" text-anchor="middle" font-size="21" fill="#8B4E12" font-weight="700">Receive token</text>
+<text x="712.5" y="190.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">JWT and user data</text>
+<rect x="885" y="127" width="195" height="86" rx="12" fill="#FFF0E1" stroke="#CB893E" stroke-width="1.7"/>
+<text x="982.5" y="160.5" text-anchor="middle" font-size="21" fill="#8B4E12" font-weight="700">Auth state</text>
+<text x="982.5" y="190.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Current session</text>
+<rect x="70" y="302" width="236" height="76" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="188.0" y="330.5" text-anchor="middle" font-size="21" fill="#1D4F91" font-weight="700">Conditional navbar</text>
+<text x="188.0" y="360.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Login or logout links</text>
+<rect x="420" y="302" width="240" height="76" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="540.0" y="330.5" text-anchor="middle" font-size="21" fill="#1D4F91" font-weight="700">Protected routes</text>
+<text x="540.0" y="360.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Redirect if logged out</text>
+<rect x="790" y="302" width="230" height="76" rx="12" fill="#FFF0E1" stroke="#CB893E" stroke-width="1.7"/>
+<text x="905.0" y="330.5" text-anchor="middle" font-size="21" fill="#8B4E12" font-weight="700">Authorized requests</text>
+<text x="905.0" y="360.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Bearer token</text>
+<rect x="70" y="414" width="236" height="68" rx="12" fill="#FFF0E1" stroke="#CB893E" stroke-width="1.7"/>
+<text x="188.0" y="438.5" text-anchor="middle" font-size="21" fill="#8B4E12" font-weight="700">Logout</text>
+<text x="188.0" y="468.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Clear auth state</text>
+<rect x="816" y="414" width="178" height="68" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="905.0" y="453.2" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Protected API</text>
+</g></svg>

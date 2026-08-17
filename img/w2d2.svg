@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="435" viewBox="0 0 1010 435" role="img" aria-labelledby="title desc">
+<title id="title">Express CRUD with in-memory storage</title><desc id="desc">Postman exercises API endpoints before the frontend is connected.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#61758B"/></marker></defs>
+<rect width="1010" height="435" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" text-anchor="start" font-size="30" fill="#16263A" font-weight="700">Express CRUD with in-memory storage</text>
+<text x="35" y="67" text-anchor="start" font-size="17" fill="#53657A" font-weight="400">Postman exercises API endpoints before the frontend is connected.</text>
+<path d="M34 88 H976" stroke="#E1E7EE" stroke-width="1"/>
+<path d="M220 216 L340 216" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="229.57" y="186" width="100.86" height="21" rx="4" fill="white"/>
+<text x="280" y="202" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">HTTP request</text>
+<path d="M340 270 L220 270" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="223.60" y="278" width="112.80" height="21" rx="4" fill="white"/>
+<text x="280" y="294" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">JSON response</text>
+<path d="M655 214 L770 214" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="683.34" y="183" width="57.31" height="22" rx="4" fill="white"/>
+<text x="712" y="200" text-anchor="middle" font-size="15" fill="#53657A" font-weight="400">CRUD</text>
+<path d="M770 270 L655 270" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="683.74" y="278" width="56.52" height="22" rx="4" fill="white"/>
+<text x="712" y="295" text-anchor="middle" font-size="15" fill="#53657A" font-weight="400">Result</text>
+<rect x="38" y="184" width="182" height="117" rx="12" fill="#F3F5F8" stroke="#64748B" stroke-width="1.7"/>
+<text x="129.0" y="233.0" text-anchor="middle" font-size="21" fill="#26374A" font-weight="700">Postman</text>
+<text x="129.0" y="262.5" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">API client</text>
+<rect x="340" y="128" width="315" height="226" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="497.5" y="189.4" text-anchor="middle" font-size="24" fill="#1C6543" font-weight="700">Express API</text>
+<text x="497.5" y="219.9" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">GET /api/resources</text>
+<text x="497.5" y="241.3" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">GET /api/resources/:id</text>
+<text x="497.5" y="262.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">POST /api/resources</text>
+<text x="497.5" y="284.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">PUT/PATCH /api/resources/:id</text>
+<text x="497.5" y="305.6" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">DELETE /api/resources/:id</text>
+<rect x="770" y="184" width="202" height="117" rx="12" fill="#F2EBFC" stroke="#9072C6" stroke-width="1.7"/>
+<text x="871.0" y="222.3" text-anchor="middle" font-size="21" fill="#624199" font-weight="700">JavaScript array</text>
+<text x="871.0" y="251.8" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">In-memory data</text>
+<text x="871.0" y="273.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Resets on restart</text>
+<text x="505" y="393" text-anchor="middle" font-size="16" fill="#26374A" font-weight="400">At this milestone, React uses local sample data.</text>
+</g></svg>

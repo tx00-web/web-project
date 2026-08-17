@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="495" viewBox="0 0 1120 495" role="img" aria-labelledby="title desc">
+<title id="title">Frontend-to-backend data flow</title><desc id="desc">Connect the React application to the Express API using HTTP and JSON.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#61758B"/></marker></defs>
+<rect width="1120" height="495" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" text-anchor="start" font-size="30" fill="#16263A" font-weight="700">Frontend-to-backend data flow</text>
+<text x="35" y="67" text-anchor="start" font-size="17" fill="#53657A" font-weight="400">Connect the React application to the Express API using HTTP and JSON.</text>
+<path d="M34 88 H1086" stroke="#E1E7EE" stroke-width="1"/>
+<path d="M280 188 L420 188" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="320.31" y="157" width="59.38" height="23" rx="4" fill="white"/>
+<text x="350" y="175" text-anchor="middle" font-size="16" fill="#53657A" font-weight="400">fetch()</text>
+<path d="M695 176 L830 176" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="731.88" y="146" width="60.25" height="23" rx="4" fill="white"/>
+<text x="762" y="164" text-anchor="middle" font-size="16" fill="#53657A" font-weight="400">CRUD</text>
+<path d="M830 218 L695 218" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="724.16" y="222" width="75.69" height="22" rx="4" fill="white"/>
+<text x="762" y="239" text-anchor="middle" font-size="15" fill="#53657A" font-weight="400">DB result</text>
+<path d="M557 242 L557 350" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="562.05" y="287" width="119.89" height="22" rx="4" fill="white"/>
+<text x="622" y="304" text-anchor="middle" font-size="15" fill="#53657A" font-weight="400">JSON response</text>
+<path d="M420 400 L280 400" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="318.40" y="370" width="63.20" height="22" rx="4" fill="white"/>
+<text x="350" y="387" text-anchor="middle" font-size="15" fill="#53657A" font-weight="400">Render</text>
+<rect x="35" y="137" width="245" height="105" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="157.5" y="180.0" text-anchor="middle" font-size="21" fill="#1D4F91" font-weight="700">React component</text>
+<text x="157.5" y="209.5" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">useEffect · Event handler</text>
+<rect x="420" y="137" width="275" height="105" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="557.5" y="180.0" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Express API</text>
+<text x="557.5" y="209.5" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Route · Controller</text>
+<rect x="830" y="137" width="255" height="105" rx="12" fill="#F2EBFC" stroke="#9072C6" stroke-width="1.7"/>
+<text x="957.5" y="180.0" text-anchor="middle" font-size="21" fill="#624199" font-weight="700">MongoDB / Mongoose</text>
+<text x="957.5" y="209.5" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Persistent resources</text>
+<rect x="420" y="350" width="275" height="100" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="557.5" y="390.5" text-anchor="middle" font-size="21" fill="#1D4F91" font-weight="700">React state update</text>
+<text x="557.5" y="420.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Data or error</text>
+<rect x="35" y="350" width="245" height="100" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="157.5" y="379.8" text-anchor="middle" font-size="21" fill="#1D4F91" font-weight="700">Updated interface</text>
+<text x="157.5" y="409.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Loading · Empty</text>
+<text x="157.5" y="430.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Success · Error</text>
+</g></svg>

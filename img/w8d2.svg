@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="465" viewBox="0 0 1120 465" role="img" aria-labelledby="title desc">
+<title id="title">Final project verification</title><desc id="desc">Review the MVP, verify the deployed application and prepare the final demonstration.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#61758B"/></marker></defs>
+<rect width="1120" height="465" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" text-anchor="start" font-size="30" fill="#16263A" font-weight="700">Final project verification</text>
+<text x="35" y="67" text-anchor="start" font-size="17" fill="#53657A" font-weight="400">Review the MVP, verify the deployed application and prepare the final demonstration.</text>
+<path d="M34 88 H1086" stroke="#E1E7EE" stroke-width="1"/>
+<path d="M273 185 L305 185" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M544 185 L576 185" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M815 185 L847 185" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M966 240 L966 302" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M847 357 L815 357" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M576 357 L544 357" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M305 357 L273 357" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="34" y="130" width="239" height="110" rx="12" fill="#F3F5F8" stroke="#64748B" stroke-width="1.7"/>
+<text x="153.5" y="175.5" text-anchor="middle" font-size="21" fill="#26374A" font-weight="700">MVP functionality</text>
+<text x="153.5" y="205.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Signup · Login · CRUD</text>
+<rect x="305" y="130" width="239" height="110" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="424.5" y="175.5" text-anchor="middle" font-size="21" fill="#1D4F91" font-weight="700">Frontend review</text>
+<text x="424.5" y="205.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">UI · Forms · Accessibility</text>
+<rect x="576" y="130" width="239" height="110" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="695.5" y="175.5" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Backend review</text>
+<text x="695.5" y="205.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">API · Database · Security</text>
+<rect x="847" y="130" width="239" height="110" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="966.5" y="175.5" text-anchor="middle" font-size="21" fill="#176A69" font-weight="700">Automated tests</text>
+<text x="966.5" y="205.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Integration · Ownership</text>
+<rect x="847" y="302" width="239" height="110" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="966.5" y="336.8" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Render deployment</text>
+<text x="966.5" y="366.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Frontend and backend</text>
+<text x="966.5" y="387.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Environment configuration</text>
+<rect x="576" y="302" width="239" height="110" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="695.5" y="336.3" text-anchor="middle" font-size="19" fill="#176A69" font-weight="700">Production verification</text>
+<text x="695.5" y="365.1" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Live URLs · Login · CRUD</text>
+<text x="695.5" y="386.5" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Routing · CORS · Swagger</text>
+<rect x="305" y="302" width="239" height="110" rx="12" fill="#F3F5F8" stroke="#64748B" stroke-width="1.7"/>
+<text x="424.5" y="336.8" text-anchor="middle" font-size="21" fill="#26374A" font-weight="700">Documentation</text>
+<text x="424.5" y="366.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Setup · URLs · Known limits</text>
+<text x="424.5" y="387.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Contribution records</text>
+<rect x="34" y="302" width="239" height="110" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="153.5" y="336.8" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Final demonstration</text>
+<text x="153.5" y="366.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Working project</text>
+<text x="153.5" y="387.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Team contributions</text>
+</g></svg>

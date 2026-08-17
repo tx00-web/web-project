@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="455" viewBox="0 0 1110 455" role="img" aria-labelledby="title desc">
+<title id="title">Backend integration testing architecture</title><desc id="desc">Exercise the exported Express app with controlled test data.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#61758B"/></marker></defs>
+<rect width="1110" height="455" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" text-anchor="start" font-size="30" fill="#16263A" font-weight="700">Backend integration testing architecture</text>
+<text x="35" y="67" text-anchor="start" font-size="17" fill="#53657A" font-weight="400">Exercise the exported Express app with controlled test data.</text>
+<path d="M34 88 H1076" stroke="#E1E7EE" stroke-width="1"/>
+<path d="M245 216 L305 216" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M485 216 L545 216" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M755 216 L820 216" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="489.73" y="185" width="50.55" height="21" rx="4" fill="white"/>
+<text x="515" y="201" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">HTTP</text>
+<rect x="759.78" y="185" width="54.44" height="21" rx="4" fill="white"/>
+<text x="787" y="201" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">CRUD</text>
+<path d="M945 305 L945 265" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="35" y="159" width="210" height="114" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="140.0" y="195.8" text-anchor="middle" font-size="21" fill="#176A69" font-weight="700">Vitest</text>
+<text x="140.0" y="225.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Test cases</text>
+<text x="140.0" y="246.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Assertions</text>
+<rect x="305" y="159" width="180" height="114" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="395.0" y="206.5" text-anchor="middle" font-size="21" fill="#176A69" font-weight="700">Supertest</text>
+<text x="395.0" y="236.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">HTTP test client</text>
+<rect x="545" y="159" width="210" height="114" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="650.0" y="195.8" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Express app</text>
+<text x="650.0" y="225.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Routes · Middleware</text>
+<text x="650.0" y="246.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">No listen() needed</text>
+<rect x="820" y="159" width="255" height="106" rx="12" fill="#F2EBFC" stroke="#9072C6" stroke-width="1.7"/>
+<text x="947.5" y="202.3" text-anchor="middle" font-size="20" fill="#624199" font-weight="700">MongoDB test database</text>
+<text x="947.5" y="231.4" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Isolated test data</text>
+<rect x="820" y="305" width="255" height="70" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="947.5" y="330.5" text-anchor="middle" font-size="21" fill="#176A69" font-weight="700">Reset test data</text>
+<text x="947.5" y="360.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Between tests as needed</text>
+<text x="555" y="417" text-anchor="middle" font-size="16" fill="#26374A" font-weight="400">Use a separate test database; do not run the suite against development data.</text>
+</g></svg>

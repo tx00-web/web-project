@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="810" viewBox="0 0 1160 810" role="img" aria-labelledby="title desc">
+<title id="title">Completed full-stack application</title><desc id="desc">Deploy the integrated system to Render and verify its production behavior.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#61758B"/></marker></defs>
+<rect width="1160" height="810" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" text-anchor="start" font-size="30" fill="#16263A" font-weight="700">Completed full-stack application</text>
+<text x="35" y="67" text-anchor="start" font-size="17" fill="#53657A" font-weight="400">Deploy the integrated system to Render and verify its production behavior.</text>
+<path d="M34 88 H1126" stroke="#E1E7EE" stroke-width="1"/>
+<rect x="35" y="115" width="785" height="508" rx="18" fill="#F8FAFC" stroke="#64748B" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="60" y="144" text-anchor="start" font-size="22" fill="#26374A" font-weight="700">Render deployment</text>
+<rect x="65" y="164" width="725" height="114" rx="14" fill="#FAFCFE" stroke="#D7E0E9" stroke-width="1.5"/>
+<text x="85" y="193" text-anchor="start" font-size="19" fill="#1D4F91" font-weight="700">Static Site</text>
+<rect x="65" y="329" width="725" height="267" rx="14" fill="#FAFCFE" stroke="#D7E0E9" stroke-width="1.5"/>
+<text x="85" y="358" text-anchor="start" font-size="19" fill="#1C6543" font-weight="700">Web Service</text>
+<path d="M427 261 L427 380" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="460.65" y="288" width="158.70" height="22" rx="4" fill="white"/>
+<text x="540" y="305" text-anchor="middle" font-size="15" fill="#53657A" font-weight="400">HTTPS / REST / JWT</text>
+<path d="M427 480 L427 511" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M427 575 L427 685" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="427.52" y="633" width="154.95" height="22" rx="4" fill="white"/>
+<text x="505" y="650" text-anchor="middle" font-size="15" fill="#53657A" font-weight="400">Database connection</text>
+<path d="M875 430 L755 430" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="760.93" y="398" width="108.14" height="21" rx="4" fill="white"/>
+<text x="815" y="414" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">Tests app code</text>
+<rect x="100" y="199" width="655" height="62" rx="12" fill="#EAF3FF" stroke="#4B83C3" stroke-width="1.7"/>
+<text x="427.5" y="221.3" text-anchor="middle" font-size="24" fill="#1D4F91" font-weight="700">React frontend</text>
+<text x="427.5" y="251.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Pages · Components · Forms · Hooks · Routing</text>
+<rect x="100" y="380" width="655" height="100" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="427.5" y="410.6" text-anchor="middle" font-size="24" fill="#1C6543" font-weight="700">Express API</text>
+<text x="427.5" y="441.0" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Routes · Controllers · Middleware · CRUD</text>
+<text x="427.5" y="462.4" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Authentication · Authorization · OpenAPI / Swagger UI</text>
+<rect x="100" y="511" width="655" height="64" rx="12" fill="#F2EBFC" stroke="#9072C6" stroke-width="1.7"/>
+<text x="427.5" y="534.0" text-anchor="middle" font-size="23" fill="#624199" font-weight="700">Mongoose</text>
+<text x="427.5" y="564.1" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">User model · Primary resource model · Schema validation</text>
+<rect x="100" y="685" width="655" height="80" rx="12" fill="#F2EBFC" stroke="#9072C6" stroke-width="1.7"/>
+<text x="427.5" y="716.3" text-anchor="middle" font-size="24" fill="#624199" font-weight="700">MongoDB database</text>
+<text x="427.5" y="746.7" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Persistent user accounts and resources</text>
+<text x="1007" y="366" text-anchor="middle" font-size="15" fill="#176A69" font-weight="700">DEVELOPMENT / CI</text>
+<rect x="875" y="383" width="250" height="94" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="1000.0" y="420.8" text-anchor="middle" font-size="22" fill="#176A69" font-weight="700">Vitest / Supertest</text>
+<text x="1000.0" y="450.6" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Exported app · API tests</text>
+<text x="1007" y="509" text-anchor="middle" font-size="16" fill="#26374A" font-weight="400">Separate test environment</text>
+</g></svg>

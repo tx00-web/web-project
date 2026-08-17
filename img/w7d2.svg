@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="482" viewBox="0 0 1040 482" role="img" aria-labelledby="title desc">
+<title id="title">OpenAPI and Swagger architecture</title><desc id="desc">Keep the documented API contract aligned with the actual Express endpoints.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10 Z" fill="#61758B"/></marker></defs>
+<rect width="1040" height="482" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" text-anchor="start" font-size="30" fill="#16263A" font-weight="700">OpenAPI and Swagger architecture</text>
+<text x="35" y="67" text-anchor="start" font-size="17" fill="#53657A" font-weight="400">Keep the documented API contract aligned with the actual Express endpoints.</text>
+<path d="M34 88 H1006" stroke="#E1E7EE" stroke-width="1"/>
+<path d="M290 220 L389 220" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="300.11" y="190" width="77.78" height="21" rx="4" fill="white"/>
+<text x="339" y="206" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">Document</text>
+<path d="M649 220 L750 220" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="659.71" y="190" width="78.58" height="21" rx="4" fill="white"/>
+<text x="699" y="206" text-anchor="middle" font-size="14" fill="#53657A" font-weight="400">Load spec</text>
+<path d="M875 274 L875 344 L160 344 L160 274" fill="none" stroke="#61758B" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="368.98" y="318" width="302.03" height="23" rx="4" fill="white"/>
+<text x="520" y="336" text-anchor="middle" font-size="16" fill="#53657A" font-weight="400">Execute HTTP request / JSON response</text>
+<rect x="35" y="165" width="255" height="109" rx="12" fill="#E9F7EE" stroke="#45936C" stroke-width="1.7"/>
+<text x="162.5" y="199.3" text-anchor="middle" font-size="21" fill="#1C6543" font-weight="700">Express API</text>
+<text x="162.5" y="228.8" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Implemented endpoints</text>
+<text x="162.5" y="250.2" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Actual request behavior</text>
+<rect x="389" y="165" width="260" height="109" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="519.0" y="210.0" text-anchor="middle" font-size="21" fill="#176A69" font-weight="700">OpenAPI specification</text>
+<text x="519.0" y="239.5" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Paths · Schemas · Auth</text>
+<rect x="750" y="165" width="255" height="109" rx="12" fill="#E5F6F5" stroke="#3B9C9A" stroke-width="1.7"/>
+<text x="877.5" y="210.0" text-anchor="middle" font-size="21" fill="#176A69" font-weight="700">Swagger UI</text>
+<text x="877.5" y="239.5" text-anchor="middle" font-size="17" fill="#16263A" font-weight="400">Interactive API docs</text>
+<text x="520" y="413" text-anchor="middle" font-size="16" fill="#26374A" font-weight="400">Verify examples, status codes and Bearer authentication against the running API.</text>
+</g></svg>
